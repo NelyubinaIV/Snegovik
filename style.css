@@ -1,0 +1,80 @@
+body {min-height: 100vh;
+  background: url("https://i.postimg.cc/9XRkg819/1767815065.png") no-repeat center/cover;
+  color: white;
+  font-family: 'Comic Sans MS', Comic Sans MS;
+  text-align: center;
+  margin: 0;
+  overflow: hidden;
+}
+
+h1 { margin: 10px; font-size: 72px; color: #FFFFFF; }
+
+#game {
+  position: relative;
+  width: 100vw;
+  height: 65vh;
+  margin: auto;
+  overflow: hidden;
+  border: none;
+}
+
+.ghost {
+  position: absolute;
+  width: 240px;
+  height: 240px;
+  background: url("https://i.postimg.cc/htcz3Y8j/1767815726-(1).png") no-repeat center/contain;
+  cursor: pointer;
+  opacity: 0.9;
+  transition: transform 0.2s, filter 0.2s;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 15px;
+  font-weight: bold;
+  color: black;
+  text-shadow: 1px 1px 2px white;
+  z-index: 1;
+}
+
+.highlight {
+  drop-shadow: 0 0 20px 10px #ff0000;
+  transform: scale(1.2);
+  z-index: 10;
+}
+
+#score{
+  font-size: 40px;
+  margin: 10px;
+  color: #ffffff;
+  text-shadow: 0 2px 6px rgba(0,0,0,.7);
+}
+
+#message{
+  font-size: 34px;
+  font-weight: 800;
+  color: #ffffff;
+  font-family: "Comic Sans MS", "Trebuchet MS", Arial, sans-serif;
+  text-shadow: 0 2px 6px rgba(0,0,0,.7);
+  margin-top: 10px;
+}
+#controls { margin: 15px; }
+
+button {
+  background: #cb720b; border: none; padding: 10px 20px;
+  margin: 5px; border-radius: 8px; cursor: pointer; font-size: 48px;
+  transition: background 0.3s;
+}
+button:hover { background: #ffaa00; }
+
+.feedback {
+  position: absolute;
+  font-size: 18px;
+  font-weight: bold;
+  animation: floatUp 1s ease-out forwards;
+  pointer-events: none;
+}
+
+@keyframes floatUp {
+  from { opacity: 1; transform: translateY(0); }
+  to { opacity: 0; transform: translateY(-40px); }
+}
